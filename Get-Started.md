@@ -1,14 +1,16 @@
-# Add Espresso Macchiato to your project
+### Add Espresso Macchiato to your project
 
-add custom repository
+1. Add custom repository
 
     maven { url = "https://dl.bintray.com/nenick/maven/" }
 
-add test dependency
+2. Add test dependency
 
     // see bintray badged for latest version
     androidTestCompile ('de.nenick:espresso-macchiato:x.x.x')
 
-add test dependency when your need permission handling
+3. Add additional test dependency when your need permission handling
 
     androidTestCompile 'com.android.support.test.uiautomator:uiautomator-v18:2.1.2'
+
+### Create your first page
