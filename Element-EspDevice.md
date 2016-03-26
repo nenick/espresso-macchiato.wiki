@@ -48,7 +48,7 @@ Close the soft keyboard.
 Its recommend to close the soft keyboard after tests run which could open it.
 Opened keyboards are sometimes not closed between tests and may result in flaky tests.
 
-> Warning: Close and open soft keyboard may take some time. Remember this if you have flaky tests with not displayed elements.
+> Warning: Close and open soft keyboard may take some time and Espresso don't wait for finish it. Remember this if you have flaky tests with not displayed elements.
 
 See also
 
