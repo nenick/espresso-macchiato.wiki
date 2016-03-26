@@ -24,7 +24,7 @@ Simple example test protocol for login process:
 * User click login button
 * Error message is shown
 
-Test done with plane Android Espresso
+Test done with standard Android Espresso
 
     onView(withId(R.id.buttonConfirm)).check(isDisabled()));
     onView(withId(R.id.editTextUsername)).perform(typeText("MyUserName"));
