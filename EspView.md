@@ -73,7 +73,7 @@ Check that no view matches the given matcher in the view hierarchy.
 
 See also
 
-* [Espresso ViewAssertions.doesNotExist()](http://developer.android.com/reference/android/support/test/espresso/assertion/ViewAssertions.html#doesNotExist()))
+* [Espresso ViewAssertions.doesNotExist()](http://developer.android.com/reference/android/support/test/espresso/assertion/ViewAssertions.html#doesNotExist())
 
 ### assertIsEnabled
 
@@ -83,7 +83,7 @@ Check that the view is in state enabled.
 
 See also
 
-* [Espresso ViewMatchers.isEnabled()](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#isEnabled()))
+* [Espresso ViewMatchers.isEnabled()](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#isEnabled())
 
 ### assertIsDisabled
 
@@ -93,4 +93,4 @@ Check that the view is in state disabled.
 
 See also
 
-* [Espresso ViewMatchers.isEnabled()](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#isEnabled()))
+* [Espresso ViewMatchers.isEnabled()](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#isEnabled())
