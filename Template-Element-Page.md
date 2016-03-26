@@ -1,6 +1,6 @@
 > Since Espresso Macchiato **X.X**
 
-<initial short description and important notes>
+.. initial short description and important notes ..
 
 ## Match view
 
