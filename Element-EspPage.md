@@ -13,7 +13,7 @@ This element inherited all actions and checks from [EspView](Element EspView).
 Create new page object with given root layout id. 
 Use it if creating a new page class would be to much.
 
-### resourceId constructor
+### resource id constructor
 
 > Since Espresso Macchiato **0.1**
 
