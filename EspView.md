@@ -90,3 +90,7 @@ See also
 > Since Espresso Macchiato **0.1**
 
 Check that the view is in state disabled.
+
+See also
+
+* [Espresso ViewMatchers.isEnabled()](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#isEnabled()))
