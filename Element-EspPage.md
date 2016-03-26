@@ -45,10 +45,10 @@ Waits until device has expected state to avoid flaky tests.
 
 Close the soft keyboard.
 
-Its recommend to close the soft keyboard after tests run which would open it.
+Its recommend to close the soft keyboard after tests run which could open it.
 Opened keyboards are sometimes not closed between tests and may result in flaky tests.
 
-> Warning: Close and open soft keyboard may take some time. Remember this if you have flaky tests with visible/not visible elements.
+> Warning: Close and open soft keyboard may take some time. Remember this if you have flaky tests with not displayed elements.
 
 See also
 
@@ -74,8 +74,12 @@ Check that the current activity orientation is in state landscape.
 
 Check that the soft keyboard is open.
 
+> Warning: Espresso don't wait for keyboard open/close actions so this method have a fixed delay to avoid flaky tests. You can change the delay by changing DELAY_TO_CHANGE_KEYBOARD_STATE
+
 ### assertSoftKeyboardIsClosed
 
 > Since Espresso Macchiato **0.2**
 
 Check that the soft keyboard is closed.
+
+> Warning: Espresso don't wait for keyboard open/close actions so this method have a fixed delay to avoid flaky tests. You can change the delay by changing DELAY_TO_CHANGE_KEYBOARD_STATE
