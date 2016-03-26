@@ -16,7 +16,7 @@ Tools like clear your application data, prepare and mock contacts, handle permis
 
 # Pure Espresso or Espresso Macchiato 
 
-Simple example test protocol for login process:
+**Simple example test protocol for login process:**
 
 * Login button is initial disabled
 * User type his name
@@ -24,7 +24,7 @@ Simple example test protocol for login process:
 * User click login button
 * Error message is shown
 
-Test done with standard Android Espresso
+**Test done with standard Android Espresso ...**
 
     onView(withId(R.id.buttonConfirm)).check(isDisabled()));
     onView(withId(R.id.editTextUsername)).perform(typeText("MyUserName"));
@@ -32,7 +32,7 @@ Test done with standard Android Espresso
     onView(withId(R.id.buttonConfirm)).perform(click()));
     onView(withId(R.id.textViewErrorMessage)).check(matches(withText("Username or password not correct.")));
 
-Test done with Espresso Macchiato
+**Test done with Espresso Macchiato ...**
 
     EspButton.byId(R.id.buttonConfirm).checkIsDisabled();
     EspEditText.byId(R.id.editTextUsername).replaceText("MyUserName");
@@ -40,7 +40,7 @@ Test done with Espresso Macchiato
     EspButton.byId(R.id.buttonConfirm).click();
     EspTextView.byId(R.id.textViewErrorMessage).checkTextIs("Username or password not correct.");
 
-Test done with page object pattern
+**Test done with page object pattern ...**
 
     loginPage.confirm().assertIsDisabled();
     loginPage.username().replaceText("MyUserName");
@@ -48,7 +48,7 @@ Test done with page object pattern
     loginPage.confirm().click();
     loginPage.errorMessage().assertTextIs("Username or password not correct.");
 
-Page implementation with Espresso Macchiato
+**Page Object Pattern with Espresso Macchiato ...**
 
     public class LoginPage {
 
