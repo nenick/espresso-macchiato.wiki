@@ -12,6 +12,10 @@ This element inherited all actions and checks from [EspView](Element EspView).
 
 Create new view element for given id.
 
+> Since Espresso Macchiato **0.1**
+
+Specify this element by his id.
+
 ### custom matcher constructor
 
 > Since Espresso Macchiato **X.X**
