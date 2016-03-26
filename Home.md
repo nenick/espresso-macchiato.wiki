@@ -14,7 +14,7 @@ And each element has different actions (click, check, scroll, etc).
 **Second goal is to provide some useful tools for testing.**
 Tools like clear your application data, prepare and mock contacts, handle permissions, etc.
 
-## Plain espresso example vs page object pattern
+# Pure Espresso compared with Espresso Macchiato 
 
 Simple example test protocol for login process:
 
