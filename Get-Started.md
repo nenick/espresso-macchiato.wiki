@@ -8,8 +8,7 @@ Add custom repository
 
 Add test dependency
 
-    // see bintray badged for latest version
-    androidTestCompile ('de.nenick:espresso-macchiato:x.x.x')
+    androidTestCompile ('de.nenick:espresso-macchiato:0.2.0')
 
 Add additional test dependency when your need permission handling
 
