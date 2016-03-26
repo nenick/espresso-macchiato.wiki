@@ -12,6 +12,8 @@ This element inherited all actions and checks from [EspView](Element EspView).
 
 Create new view element for given id.
 
+### resource id constructor
+
 > Since Espresso Macchiato **0.1**
 
 Specify this element by his id.
