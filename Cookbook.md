@@ -1,1 +1,1 @@
-* [Dummy Launcher](Dummy Launcher)
+* [Dummy Launcher](Recipe Dummy Launcher)
