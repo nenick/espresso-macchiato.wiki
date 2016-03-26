@@ -7,9 +7,9 @@ The hamcrest style is not easy to read and not very intuitive to use compared wi
 So the learning phase for testing with espresso may take a long time.
 Specially when you miss some experience with hamcrest, espresso and common android layouts (NavigationView, ActionBar).
 
-**Page Pattern:** The current visible screen is called a page.
+**Page Object Pattern:** The current visible screen is called a page.
 Each page has specific elements (Drawer, Button, List, etc).
-And each element has different actions (click, check, scroll, etc).
+And each element has different actions (click, check, scroll, etc). http://martinfowler.com/bliki/PageObject.html
 
 **Second goal is to provide some useful tools for testing.**
 Tools like clear your application data, prepare and mock contacts, handle permissions, etc.
