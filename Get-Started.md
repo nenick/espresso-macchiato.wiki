@@ -1,3 +1,5 @@
+To get started you can also look at this [example project](https://github.com/nenick/espresso-macchiato/tree/master/sampleapp).
+
 ### Add Espresso Macchiato to your project
 
 1. Add custom repository
@@ -14,3 +16,5 @@
     androidTestCompile 'com.android.support.test.uiautomator:uiautomator-v18:2.1.2'
 
 ### Create your first page
+
+(TODO)
