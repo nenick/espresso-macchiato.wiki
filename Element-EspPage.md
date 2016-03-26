@@ -46,7 +46,7 @@ Waits until device has expected state to avoid flaky tests.
 Close the soft keyboard.
 
 Its recommend to close the soft keyboard after tests run which would open it.
-Open keyboards are sometimes not be closed between tests and may result in flaky tests.
+Opened keyboards are sometimes not closed between tests and may result in flaky tests.
 
 > Warning: Close and open soft keyboard may take some time. Remember this if you have flaky tests with visible/not visible elements.
 
