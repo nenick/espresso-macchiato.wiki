@@ -11,6 +11,11 @@ Extending this element is a good starting point if you need to create a new view
 
 Create new view element for given id.
 
+### resource id constructor
+
+> Since Espresso Macchiato **0.1**
+
+Specify this element by his id.
 ### custom matcher constructor
 
 > Since Espresso Macchiato **0.2**
