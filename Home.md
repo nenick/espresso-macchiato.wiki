@@ -14,7 +14,7 @@ And each element has different actions (click, check, scroll, etc).
 **Second goal is to provide some useful tools for testing.**
 Tools like clear your application data, prepare and mock contacts, handle permissions, etc.
 
-# Pure Espresso compared with Espresso Macchiato 
+# Pure Espresso or Espresso Macchiato 
 
 Simple example test protocol for login process:
 
