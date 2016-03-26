@@ -1,13 +1,19 @@
 Contribution is always welcome!
 
-#### Test before you push
+## Wiki Contribution
+
+* [Template Element Page](Template Element Page)
+
+## Code contribution
+
+### Test before you push
 
 Always write some tests to prove the functionality and stability for new elements and tools.
 Run basic tests to have a high chance that automatic build and test will not fail.
 
     ./test-roject.sh
 
-#### Create release
+## Create release
 
 Finish RELEASE_NOTES.md and run following command from your PC (change version!):
 
