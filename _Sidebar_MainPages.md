@@ -2,6 +2,7 @@
 
 * [Home](Home)
 * [Get Started](Get Started)
+* [Cookbook](Cookbook)
 * [Available Elements](Available Elements)
 * [Available Tools](Available Tools)
 * [Available Mocks](Available Mocks)
