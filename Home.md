@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 *Espresso Macchiato: A dollop of foamed milk with the texture of melted ice cream.*
 
@@ -12,7 +12,7 @@ Each page has specific elements (Drawer, Button, List, etc).
 And each element has different actions (click, check, scroll, etc).
 
 **Second goal is to provide some useful tools for testing.**
-Tools like clear your application data, contacts, permissions, etc.
+Tools like clear your application data, prepare and mock contacts, handle permissions, etc.
 
 ## Plain espresso example vs page object pattern
 
@@ -68,47 +68,3 @@ Page implementation with Espresso Macchiato
             return EspTextView.byId(R.id.textViewErrorMessage);
         }
     }
-
-## Add espresso macchiato library to your project
-
-add custom repository
-
-    maven { url = "https://dl.bintray.com/nenick/maven/" }
-
-add test dependency
-
-    // see bintray badged for latest version
-    androidTestCompile ('de.nenick:espresso-macchiato:x.x.x')
-
-add test dependency when your need permission handling
-
-    androidTestCompile 'com.android.support.test.uiautomator:uiautomator-v18:2.1.2'
-
-<a name="contribute"></a>
-## Contribute
-
-Always write some tests to prove the functionality and stability for new elements and tools.
-
-#### Check before you push
-
-Run basic tests to have a high chance that automatic build and test will not fail.
-
-    ./test-rpoject.sh
-
-#### Create release
-
-Finish RELEASE_NOTES.md and run following command from your PC (change version!):
-
-    ./gradlew :library:release -Prelease.version=1.2.0
-
-This command will do and trigger:
-
-1. do: check current git status for not synchronized changes
-2. do: create new release tag with given release.version
-3. do: push release tag to github
-4. trigger: circle ci to build and test the release tag
-5. trigger: circle ci to push the release artifacts to github
-6. trigger: circle ci to push the release artifacts to bintray
-
-With the last step the release is ready and can be used.
-Now its time to update this README file.
