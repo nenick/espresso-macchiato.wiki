@@ -1,1 +1,1 @@
-* [Dummy Luncher](Dummy Luncher)
+* [Dummy Launcher](Dummy Launcher)
