@@ -28,4 +28,8 @@ This command will do and trigger:
 5. trigger: circle ci to push the release artifacts to github
 6. trigger: circle ci to push the release artifacts to bintray
 
-With the last trigger the release is ready and can be used. As last step update the version announcement in [wiki sidebar](https://github.com/nenick/espresso-macchiato/wiki/_Sidebar_MainPages/_edit)
+When last trigger was successful the release is ready to use. 
+As last step update the version at:
+
+* [Wiki Sidebar](https://github.com/nenick/espresso-macchiato/wiki/_Sidebar_MainPages/_edit)
+* [Get Started](https://github.com/nenick/espresso-macchiato/wiki/Get-Started/_edit)
