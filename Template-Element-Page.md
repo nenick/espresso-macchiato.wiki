@@ -1,0 +1,40 @@
+> Since Espresso Macchiato **X.X**
+
+<initial short description and important notes>
+
+## Match view
+
+### byId
+
+> Since Espresso Macchiato **X.X**
+
+Create new view element for given id.
+
+### custom matcher constructor
+
+> Since Espresso Macchiato **X.X**
+
+Use this element with more specific matcher.
+
+## Element actions
+
+### Action
+
+> Since Espresso Macchiato **X.X**
+
+Perform ... description
+
+See also
+
+* [Espresso ViewActions.click()](http://developer.android.com/reference/android/support/test/espresso/action/ViewActions.html#click())
+
+## Element Assertions
+
+### assert...
+
+> Since Espresso Macchiato **X.X**
+
+Check ... description
+
+See also
+* [Espresso ViewMatchers.isCompletelyDisplayed()](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#withEffectiveVisibility(android.support.test.espresso.matcher.ViewMatchers.Visibility))
