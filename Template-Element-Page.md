@@ -2,6 +2,8 @@
 
 .. initial short description and important notes ..
 
+This element inherited all actions and checks from [EspView](Element EspView).
+
 ## Match view
 
 ### byId
