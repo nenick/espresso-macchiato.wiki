@@ -2,30 +2,30 @@ This page contains the list of all Android like view elements, with links to the
 
 ## Basics
 
-* [EspPage](EspPage)
-* [EspView](EspView)
-* [EspDevice](EspDevice)
+* [EspPage](Element EspPage)
+* [EspView](Element EspView)
+* [EspDevice](Element EspDevice)
 
 ## Common
 
-* [EspButton](EspButton)
-* [EspTextView](EspTextView)
-* [EspEditText](EspEditText)
+* [EspButton](Element EspButton)
+* [EspTextView](Element EspTextView)
+* [EspEditText](Element EspEditText)
 
 ## Adapter View
 
-* [EspAdapterView](EspAdapterView)
-* [EspAdapterViewItem](EspAdapterViewItem)
-* [EspListView](EspListView)
-* [EspListViewItem](EspListViewItem)
+* [EspAdapterView](Element EspAdapterView)
+* [EspAdapterViewItem](Element EspAdapterViewItem)
+* [EspListView](Element EspListView)
+* [EspListViewItem](Element EspListViewItem)
 
 ## Dialogs
 
-* [EspDialog](EspDialog)
-* [EspAlertDialog](EspAlertDialog)
-* [EspPermissionDialog](EspPermissionDialog)
+* [EspDialog](Element EspDialog)
+* [EspAlertDialog](Element EspAlertDialog)
+* [EspPermissionDialog](Element EspPermissionDialog)
 
 ## Navigation Drawer
 
-* [EspDrawer](EspDrawer)
-* [EspNavigationMenuItem](EspNavigationMenuItem)
+* [EspDrawer](Element EspDrawer)
+* [EspNavigationMenuItem](Element EspNavigationMenuItem)
