@@ -41,7 +41,7 @@ Tools like clear your application data, prepare and mock contacts, handle permis
     EspButton.byId(R.id.buttonConfirm).click();
     EspTextView.byId(R.id.textViewErrorMessage).checkTextIs("Username or password not correct.");
 
-**Test done with page object pattern ...**
+**Test done with Page Object Pattern ...**
 
     loginPage.confirm().assertIsDisabled();
     loginPage.username().replaceText("MyUserName");
