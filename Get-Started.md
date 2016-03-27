@@ -1,6 +1,6 @@
 To get started you can also look at this [example project](https://github.com/nenick/espresso-macchiato/tree/master/sampleapp).
 
-### Add Espresso Macchiato to your project
+## Add Espresso Macchiato to your project
 
 Add custom repository
 
@@ -14,7 +14,7 @@ Add additional test dependency when your need permission handling
 
     androidTestCompile 'com.android.support.test.uiautomator:uiautomator-v18:2.1.2'
 
-### Start with your first Page Object
+## Start with your first Page Object
 
 Its recommend to extend the EspPage but not necessary. It would give you some standard actions and checks you can do with a page. 
 
@@ -29,7 +29,7 @@ Its recommend to extend the EspPage but not necessary. It would give you some st
 
 With this page you can start writing your tests by checking that this page is currently shown `assertIsVisible` or not `assertNotExist`.
 
-### Add some elements
+## Add some elements
 
 For each element use a simple access method in your Page Object.
 
