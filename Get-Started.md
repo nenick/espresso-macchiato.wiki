@@ -27,7 +27,7 @@ Its recommend to extend the EspPage but not necessary. It would give you some st
         }
     }
 
-With this page you can start writing your tests by checking that this page is currently shown (assertIsVisible) or not (assertNotExist).
+With this page you can start writing your tests by checking that this page is currently shown `assertIsVisible` or not `assertNotExist`.
 
 ### Add some elements
 
