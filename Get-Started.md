@@ -14,6 +14,29 @@ Add additional test dependency when your need permission handling
 
     androidTestCompile 'com.android.support.test.uiautomator:uiautomator-v18:2.1.2'
 
-### Create your first page
+### Start with your first Page Object
 
-(TODO)
+Its recommend to extend the EspPage but not necessary. It would give you some standard actions and checks you can do with a page. 
+
+*The EspPage constructor requested a resource id. Optimal this should be a unique which is only used once for a specific layout.*
+    
+    public class MyPage extends EspPage {
+
+        public MyPage() {
+            super(R.id.layout_activity_first_page);
+        }
+    }
+
+With this page you can start writing your tests by checking that this page is currently shown (assertIsVisible) or not (assertNotExist).
+
+### Add some elements
+
+For each element use a simple access method in your Page Object.
+
+    public EspButton myButton() {
+        return EspButton.byId(R.id.my_button)
+    }
+
+    public EspTextView myTextView() {
+        return EspTextView.byId(R.id.my_text_view)
+    }
