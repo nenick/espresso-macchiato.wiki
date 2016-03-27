@@ -32,8 +32,8 @@ Perform a click on the view. Espresso can perform a click in many situations but
 
 See also
 
-* [assertIsDisplayedOnScreen](#assertIsDisplayedOnScreen)
-* [Espresso ViewActions.click()](http://developer.android.com/reference/android/support/test/espresso/action/ViewActions.html#click())
+* [assertIsDisplayedOnScreen()](#assertIsDisplayedOnScreen)
+* [Espresso click()](http://developer.android.com/reference/android/support/test/espresso/action/ViewActions.html#click())
 
 ## Element Assertions
 
@@ -46,8 +46,8 @@ Check that a view is currently full shown on the screen so the user can see it.
 A view can exist and is in state visible but not currently displayed.
 
 See also
-* [assertIsVisible](#assertIsVisible) To check if view is just visible.
-* [Espresso ViewMatchers.isCompletelyDisplayed()](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#withEffectiveVisibility(android.support.test.espresso.matcher.ViewMatchers.Visibility))
+* [assertIsVisible()](#assertIsVisible) To check if view is just visible.
+* [Espresso isCompletelyDisplayed()](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#withEffectiveVisibility(android.support.test.espresso.matcher.ViewMatchers.Visibility))
 
 ### assertIsVisible
 
@@ -57,8 +57,8 @@ Check that the view is in state visible.
 
 See also
 
-* [assertIsDisplayedOnScreen](#assertIsDisplayedOnScreen) To check if the view is currently shown to the user.
-* [Espresso ViewMatchers.withEffectiveVisibility(Visibility)](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#withEffectiveVisibility(android.support.test.espresso.matcher.ViewMatchers.Visibility))
+* [assertIsDisplayedOnScreen()](#assertIsDisplayedOnScreen) To check if the view is currently shown to the user.
+* [Espresso withEffectiveVisibility(Visibility)](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#withEffectiveVisibility(android.support.test.espresso.matcher.ViewMatchers.Visibility))
 
 ### assertIsHidden
 
@@ -68,7 +68,7 @@ Check that the view is in state invisible or gone.
 
 See also
 
-* [Espresso ViewMatchers.withEffectiveVisibility()](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#withEffectiveVisibility(android.support.test.espresso.matcher.ViewMatchers.Visibility))
+* [Espresso withEffectiveVisibility()](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#withEffectiveVisibility(android.support.test.espresso.matcher.ViewMatchers.Visibility))
 
 ### assertNotExist
 
@@ -78,7 +78,7 @@ Check that no view matches the given matcher in the view hierarchy.
 
 See also
 
-* [Espresso ViewAssertions.doesNotExist()](http://developer.android.com/reference/android/support/test/espresso/assertion/ViewAssertions.html#doesNotExist())
+* [Espresso doesNotExist()](http://developer.android.com/reference/android/support/test/espresso/assertion/ViewAssertions.html#doesNotExist())
 
 ### assertIsEnabled
 
@@ -88,7 +88,7 @@ Check that the view is in state enabled.
 
 See also
 
-* [Espresso ViewMatchers.isEnabled()](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#isEnabled())
+* [Espresso isEnabled()](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#isEnabled())
 
 ### assertIsDisabled
 
@@ -98,4 +98,4 @@ Check that the view is in state disabled.
 
 See also
 
-* [Espresso ViewMatchers.isEnabled()](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#isEnabled())
+* [Espresso isEnabled()](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#isEnabled())
