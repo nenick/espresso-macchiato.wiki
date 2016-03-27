@@ -18,7 +18,7 @@ Add additional test dependency when your need permission handling
 
 Its recommend to extend the EspPage but not necessary. It would give you some standard actions and checks you can do with a page. 
 
-> The EspPage constructor requested a resource id. Optimal this should be unique and is only used once for a specific layout. This avoid that you must select view hierarchies, or strange test effects like report visible but should not exist anymore.
+> The EspPage constructor requests a resource id. Optimal this should be unique and is only used once for a specific layout. This avoid that you must select view hierarchies, or strange test effects like report visible but should not exist anymore.
     
     public class MyPage extends EspPage {
 
