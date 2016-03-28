@@ -19,13 +19,13 @@ Create element with base matcher for given id.
 
 ### EspXxx(int resourceId)
 
-> Since Espresso Macchiato **0.1**
+> Since Espresso Macchiato **X.X**
 
 Create element with base matcher for given id.
 
 ### EspXxx(Matcher<View> base)
 
-> Since Espresso Macchiato **0.2**
+> Since Espresso Macchiato **X.X**
 
 Create element with custom base matcher. 
 This may be a single matcher or any collections like [Hamcrest allOf(Matcher)](http://hamcrest.org/JavaHamcrest/javadoc/1.3/org/hamcrest/Matchers.html#allOf(java.lang.Iterable))
