@@ -33,9 +33,9 @@ This may be a single matcher or any collections like [Hamcrest allOf(Matcher)](h
 <a name="element-actions" />
 # Element actions
 
-### action xxx
-
 For more actions see also [EspView](Element EspView#element-actions).
+
+### action xxx
 
 > Since Espresso Macchiato **X.X**
 
