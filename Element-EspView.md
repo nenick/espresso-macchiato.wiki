@@ -28,7 +28,7 @@ Use this element with more specific matcher.
 
 > Since Espresso Macchiato **0.1**
 
-Perform a click on the view. Espresso can perform a click in many situations but this click is only successful if the view is displayed on screen.
+Perform a click on the view. Espresso can perform a click in many situations but this click is only successful if the view is displayed on screen. Click is also successful if the view is not clickable but without any effect.
 
 See also
 
