@@ -1,6 +1,6 @@
 > Since Espresso Macchiato **0.1**
 
-Checks and assertions for Button.
+Checks and assertions for a Button.
 
 **This element inherited all actions and checks from [EspView](Element EspView).**
 
