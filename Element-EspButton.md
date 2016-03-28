@@ -42,7 +42,7 @@ This may be a single matcher or any collections like [Hamcrest allOf(Matcher)](h
 For more actions see also [EspView](Element EspView#element-actions).
 
 <a name="element-assertions" />
-# Element Assertions
+# Element assertions
 
 For more assertions see also [EspView](Element EspView#element-assertions).
 
