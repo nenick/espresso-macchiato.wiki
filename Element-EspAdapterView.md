@@ -11,7 +11,7 @@ Base for checks and assertions for a AdapterView.
 <a name="match-view" />
 # Match view
 
-### EspAdapterView.dyId(int)
+### EspAdapterView.byId(int)
 
 > Since Espresso Macchiato **0.3**
 
