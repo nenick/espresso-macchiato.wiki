@@ -13,13 +13,13 @@ Take this as base class for new page objects. Recommend is to give your activity
 
 Create element with base matcher for given id.
 
-### EspView(int resourceId)
+### EspPage(int resourceId)
 
 > Since Espresso Macchiato **0.1**
 
 Create element with base matcher for given id.
 
-### EspView(Matcher<View> base)
+### EspPage(Matcher<View> base)
 
 > Since Espresso Macchiato **0.2**
 
