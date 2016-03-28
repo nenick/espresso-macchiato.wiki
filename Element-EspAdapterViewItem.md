@@ -10,19 +10,19 @@ Checks and assertions for a AdapterView entries. Includes ChildViews and Adapter
 <a name="match-view" />
 # Match view
 
-### EspAdapterViewItem.byText(String text, String dataSourceField)
+### EspAdapterViewItem.byText(String text, String property)
 
 > Since Espresso Macchiato **0.3**
 
 Create element with base matcher for given text at target adapter item property.
 
-### EspAdapterViewItem(String text, String dataSourceField)
+### EspAdapterViewItem(String text, String property)
 
 > Since Espresso Macchiato **0.3**
 
 Create element with base matcher for given text at target adapter item property.
 
-### onRow(Object value, String dataSourceField)
+### onRow(Object value, String property)
 
 > Since Espresso Macchiato **0.3**
 
