@@ -35,11 +35,11 @@ This may be a single matcher or any collections like [Hamcrest allOf(Matcher)](h
 
 For actions with ListView items see [EspListViewItem](Element EspListViewItem)
 
-For more actions see also [EspView](Element EspView#element-actions).
+For more actions see also [EspAdapterView](Element EspAdapterView#element-actions).
 
 <a name="element-assertions" />
 # Element assertions
 
 For assertions with ListView items see [EspListViewItem](Element EspListViewItem)
 
-For more assertions see also [EspView](Element EspView#element-assertions).
+For more assertions see also [EspAdapterView](Element EspAdapterView#element-assertions).
