@@ -39,6 +39,8 @@ This may be a single matcher or any collections like [Hamcrest allOf(Matcher)](h
 <a name="element-actions" />
 # Element actions
 
+For more actions see also [EspView](Element EspView#element-actions).
+
 ### replaceText(String newText)
 
 > Since Espresso Macchiato **0.1**
@@ -51,6 +53,8 @@ See also
 
 <a name="element-assertions" />
 # Element Assertions
+
+For more assertions see also [EspView](Element EspView#element-assertions).
 
 ### assertTextIs(String expected)
 
