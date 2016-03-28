@@ -56,5 +56,3 @@ See also
 For assertions with NavigationView items see [EspNavigationMenuItem](Element EspNavigationMenuItem).
 
 For more assertions see also [EspView](Element EspView#element-assertions).
-
-For more assertions see also [EspView](Element EspView#element-assertions).
