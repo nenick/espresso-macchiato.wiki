@@ -4,9 +4,9 @@ Checks and assertions for a ListView.
 
 **This element inherited all actions and checks from [EspAdapterView](Element EspAdapterView).**
 
-* [Match View](#match-view)
-* [Element Actions](#element-actions)
-* [Element Assertions](#element-assertions)
+* [Match view](#match-view)
+* [Element actions](#element-actions)
+* [Element assertions](#element-assertions)
 
 <a name="match-view" />
 # Match view
@@ -35,7 +35,11 @@ This may be a single matcher or any collections like [Hamcrest allOf(Matcher)](h
 
 For actions with ListView items see [EspListViewItem](Element EspListViewItem)
 
+For more actions see also [EspView](Element EspView#element-actions).
+
 <a name="element-assertions" />
-# Element Assertions
+# Element assertions
 
 For assertions with ListView items see [EspListViewItem](Element EspListViewItem)
+
+For more assertions see also [EspView](Element EspView#element-assertions).
