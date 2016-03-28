@@ -33,7 +33,7 @@ This may be a single matcher or any collections like [Hamcrest allOf(Matcher)](h
 
 > Since Espresso Macchiato **0.2**
 
-Access the specified view by his initial base matcher. You can add additional matcher to specify the view by providing them as parameter.
+Access the specified view by his initial base matcher. You can add additional matcher to specify the view by providing them as parameter. Method is protected to avoid to much unnecessary public methods.
 
 <a name="element-actions" />
 # Element actions
