@@ -38,6 +38,8 @@ For actions with AdapterView items see [EspAdapterViewItem](Element EspAdapterVi
 <a name="element-assertions" />
 # Element Assertions
 
+For assertions with AdapterView items see [EspAdapterViewItem](Element EspAdapterViewItem)
+
 ### assertItemCountIs(int expected)
 
 > Since Espresso Macchiato **0.3**
