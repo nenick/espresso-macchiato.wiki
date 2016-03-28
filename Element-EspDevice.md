@@ -89,4 +89,4 @@ Check that the soft keyboard is open.
 
 Check that the soft keyboard is closed.
 
-> Warning: Espresso don't wait for keyboard open/close actions so this method have a fixed delay to avoid flaky tests. You can change the delay by changing EspDevice.DELAY_TO_CHANGE_KEYBOARD_STATE
+> Warning: Espresso don't wait for keyboard open/close actions so this method have a fixed delay to avoid flaky tests. You can adjust the delay by changing EspDevice.DELAY_TO_CHANGE_KEYBOARD_STATE
