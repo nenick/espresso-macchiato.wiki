@@ -3,7 +3,7 @@
 Basic view actions and assertions for a common view. Used as base class for mostly all view elements.
 Extending this element is a good starting point if you need to create a new view element.
 
-## Match view
+# Match view
 
 ### EspView.byId(int resourceId)
 
@@ -30,7 +30,7 @@ This may be a single matcher or collection like [Hamcrest allOf(Matcher)](http:/
 
 Access the specified view by his initial base matcher. You can add additional matcher to specify the view by providing them as parameter.
 
-## Element actions
+# Element actions
 
 ### click
 
@@ -43,7 +43,7 @@ See also
 * [assertIsDisplayedOnScreen()](#assertIsDisplayedOnScreen)
 * [Espresso Action click()](http://developer.android.com/reference/android/support/test/espresso/action/ViewActions.html#click())
 
-## Element Assertions
+# Element Assertions
 
 <a name="assertIsDisplayedOnScreen"></a>
 ### assertIsDisplayedOnScreen
