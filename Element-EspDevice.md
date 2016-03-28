@@ -1,8 +1,13 @@
 > Since Espresso Macchiato **0.2**
 
+Provide some common actions and checks which you can do with a device.
 
+* [Match View](#match-view)
+* [Element Actions](#element-actions)
+* [Element Assertions](#element-assertions)
 
-## Match view
+<a name="match-view" />
+# Match view
 
 ### root
 
@@ -10,7 +15,8 @@
 
 Use this to access device actions and checks.
 
-## Element actions
+<a name="element-actions" />
+# Element actions
 
 ### clickBackButton
 
@@ -54,7 +60,8 @@ See also
 
 * [Espresso.closeSoftKeyboard()](http://developer.android.com/reference/android/support/test/espresso/Espresso.html#closeSoftKeyboard())
 
-## Element Assertions
+<a name="element-assertions" />
+# Element Assertions
 
 ### assertOrientationIsPortrait
 
