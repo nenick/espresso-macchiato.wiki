@@ -9,13 +9,13 @@ Checks and assertions for ListView entries including ChildViews and AdapterItems
 <a name="match-view" />
 # Match view
 
-### EspAdapterViewItem.byText(String text, String property)
+### EspListViewItem.byText(String text, String property)
 
 > Since Espresso Macchiato **0.3**
 
 Create element with base matcher for given text at target adapter item property.
 
-### EspAdapterViewItem(String text, String property)
+### EspListViewItem(String text, String property)
 
 > Since Espresso Macchiato **0.3**
 
