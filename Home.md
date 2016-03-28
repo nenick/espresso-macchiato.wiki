@@ -51,9 +51,9 @@ Tools like clear your application data, prepare and mock contacts, handle permis
 
 **Page Object Pattern with Espresso Macchiato ...**
 
-    public class LoginPage {
+    public class LoginPage extends EspPage {
 
-        public EspButton confirn() {
+        public EspButton confirm() {
             return EspButton.byId(R.id.buttonConfirm);
         }
 
