@@ -10,13 +10,13 @@ Checks and assertions for a Button.
 <a name="match-view" />
 # Match view
 
-### EspB.byId(int)
+### EspButton.byId(int)
 
 > Since Espresso Macchiato **0.1**
 
 Create element with base matcher for given id.
 
-### EspB.byText(String)
+### EspButton.byText(String)
 
 > Since Espresso Macchiato **0.2**
 
