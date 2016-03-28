@@ -10,7 +10,7 @@ Checks and assertions for a AdapterView entries. Includes ChildViews and Adapter
 <a name="match-view" />
 # Match view
 
-### EspAdapterViewItem.byText(String, String)
+### EspAdapterViewItem.byText(String text, String dataSourceField)
 
 > Since Espresso Macchiato **0.3**
 
