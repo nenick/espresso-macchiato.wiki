@@ -1,6 +1,6 @@
 > Since Espresso Macchiato **X.X**
 
-.. initial short description and important notes ..
+Checks and assertions for a .. initial short description and important notes ..
 
 **This element inherited all actions and checks from [EspView](Element EspView).**
 
