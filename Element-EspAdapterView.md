@@ -33,7 +33,7 @@ This may be a single matcher or any collections like [Hamcrest allOf(Matcher)](h
 <a name="element-actions" />
 # Element actions
 
-For actions with adapter view items see [EspAdapterViewItem](Element EspAdapterViewItem)
+For actions with AdapterView items see [EspAdapterViewItem](Element EspAdapterViewItem)
 
 <a name="element-assertions" />
 # Element Assertions
