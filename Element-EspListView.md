@@ -1,6 +1,6 @@
 > Since Espresso Macchiato **0.3**
 
-Base for checks and assertions for a ListView.
+Checks and assertions for a ListView.
 
 **This element inherited all actions and checks from [EspAdapterView](Element EspAdapterView).**
 
