@@ -30,7 +30,7 @@ See also
 
 * [Espresso Action click()](http://developer.android.com/reference/android/support/test/espresso/action/ViewActions.html#click())
 
-<a name="element-actions" />
+<a name="element-assertions" />
 # Element Assertions
 
 ### assert xxx
