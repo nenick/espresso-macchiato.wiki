@@ -1,6 +1,6 @@
 > Since Espresso Macchiato **0.3**
 
-Base for checks and assertions for a AdapterView.
+Base for checks and assertions for a AdapterView. Recommend is to use more specific elements like [EspListView](Element EspListView)
 
 **This element inherited all actions and checks from [EspView](Element EspView).**
 
