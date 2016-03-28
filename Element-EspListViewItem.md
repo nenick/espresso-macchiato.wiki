@@ -4,7 +4,9 @@ Checks and assertions for ListView entries including ChildViews and AdapterItems
 
 **This element inherited all actions and checks from [EspAdapterViewItem](Element EspAdapterViewItem).**
 
-* [Match View](#match-view)
+* [Match view](#match-view)
+* [Element actions](#element-actions)
+* [Element assertions](#element-assertions)
 
 <a name="match-view" />
 # Match view
@@ -20,3 +22,13 @@ Create element with base matcher for given text at target adapter item property.
 > Since Espresso Macchiato **0.3**
 
 Create element with base matcher for given text at target adapter item property.
+
+<a name="element-actions" />
+# Element actions
+
+For more actions see also [EspAdapterViewItem](Element EspAdapterViewItem#element-actions).
+
+<a name="element-assertions" />
+# Element assertions
+
+For more assertions see also [EspAdapterViewItem](Element EspAdapterViewItem#element-assertions).
