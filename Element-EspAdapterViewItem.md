@@ -1,6 +1,6 @@
 > Since Espresso Macchiato **0.3**
 
-Checks and assertions for a AdapterView entries. Includes ChildViews and AdapterItems.
+Checks and assertions for AdapterView entries including ChildViews and AdapterItems.
 
 **This element inherited all actions and checks from [EspView](Element EspView).**
 
