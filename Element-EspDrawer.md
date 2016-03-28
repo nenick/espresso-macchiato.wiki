@@ -26,6 +26,8 @@ Create element with base matcher for given DrawerLayout id and content id.
 <a name="element-actions" />
 # Element actions
 
+For more actions see also [EspView](Element EspView#element-actions).
+
 ### open()
 
 > Since Espresso Macchiato **0.1**
@@ -49,4 +51,4 @@ See also
 <a name="element-assertions" />
 # Element Assertions
 
-For more assertions see [EspView](Element EspView#element-assertions)
+For more assertions see also [EspView](Element EspView#element-assertions).
