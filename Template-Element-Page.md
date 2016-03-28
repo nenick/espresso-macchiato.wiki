@@ -2,31 +2,25 @@
 
 .. initial short description and important notes ..
 
-This element inherited all actions and checks from [EspView](Element EspView).
+**This element inherited all actions and checks from [EspView](Element EspView).**
 
-## Match view
+* [Match View](#match-view)
+* [Element Actions](#element-actions)
+* [Element Assertions](#element-assertions)
 
-### byId
+<a name="match-view" />
+# Match view
 
-> Since Espresso Macchiato **X.X**
-
-Create new view element for given id.
-
-### resource id constructor
-
-> Since Espresso Macchiato **0.1**
-
-Specify this element by his id.
-
-### custom matcher constructor
+### EspXxxx.byId(int)
 
 > Since Espresso Macchiato **X.X**
 
-Use this element with more specific matcher.
+Create element with base matcher for given id.
 
-## Element actions
+<a name="element-actions" />
+# Element actions
 
-### Action
+### action xxx
 
 > Since Espresso Macchiato **X.X**
 
@@ -34,15 +28,16 @@ Perform ... description
 
 See also
 
-* [Espresso ViewActions.click()](http://developer.android.com/reference/android/support/test/espresso/action/ViewActions.html#click())
+* [Espresso Action click()](http://developer.android.com/reference/android/support/test/espresso/action/ViewActions.html#click())
 
-## Element Assertions
+<a name="element-actions" />
+# Element Assertions
 
-### assert...
+### assert xxx
 
 > Since Espresso Macchiato **X.X**
 
 Check ... description
 
 See also
-* [Espresso ViewMatchers.isCompletelyDisplayed()](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#withEffectiveVisibility(android.support.test.espresso.matcher.ViewMatchers.Visibility))
+* [Espresso Matcher isCompletelyDisplayed()](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#withEffectiveVisibility(android.support.test.espresso.matcher.ViewMatchers.Visibility))
