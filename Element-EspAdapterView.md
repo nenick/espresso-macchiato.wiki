@@ -4,9 +4,9 @@ Base for checks and assertions for a AdapterView. Recommend is to use more speci
 
 **This element inherited all actions and checks from [EspView](Element EspView).**
 
-* [Match View](#match-view)
-* [Element Actions](#element-actions)
-* [Element Assertions](#element-assertions)
+* [Match view](#match-view)
+* [Element actions](#element-actions)
+* [Element assertions](#element-assertions)
 
 <a name="match-view" />
 # Match view
@@ -35,10 +35,14 @@ This may be a single matcher or any collections like [Hamcrest allOf(Matcher)](h
 
 For actions with AdapterView items see [EspAdapterViewItem](Element EspAdapterViewItem)
 
+For more actions see also [EspView](Element EspView#element-actions).
+
 <a name="element-assertions" />
-# Element Assertions
+# Element assertions
 
 For assertions with AdapterView items see [EspAdapterViewItem](Element EspAdapterViewItem)
+
+For more assertions see also [EspView](Element EspView#element-assertions).
 
 ### assertItemCountIs(int expected)
 
