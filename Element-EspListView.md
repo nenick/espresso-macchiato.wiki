@@ -1,0 +1,41 @@
+> Since Espresso Macchiato **0.3**
+
+Base for checks and assertions for a ListView.
+
+**This element inherited all actions and checks from [EspAdapterView](Element EspAdapterView).**
+
+* [Match View](#match-view)
+* [Element Actions](#element-actions)
+* [Element Assertions](#element-assertions)
+
+<a name="match-view" />
+# Match view
+
+### EspListView.byId(int)
+
+> Since Espresso Macchiato **0.3**
+
+Create element with base matcher for given id.
+
+### EspListView(int resourceId)
+
+> Since Espresso Macchiato **0.3**
+
+Create element with base matcher for given id.
+
+### EspListView(Matcher<View> base)
+
+> Since Espresso Macchiato **0.3**
+
+Create element with custom base matcher. 
+This may be a single matcher or any collections like [Hamcrest allOf(Matcher)](http://hamcrest.org/JavaHamcrest/javadoc/1.3/org/hamcrest/Matchers.html#allOf(java.lang.Iterable))
+
+<a name="element-actions" />
+# Element actions
+
+For actions with ListView items see [EspListViewItem](Element EspListViewItem)
+
+<a name="element-assertions" />
+# Element Assertions
+
+For assertions with ListView items see [EspListViewItem](Element EspListViewItem)
