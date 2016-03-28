@@ -1,6 +1,6 @@
 > Since Espresso Macchiato **0.3**
 
-Checks and assertions for AdapterView entries including ChildViews and AdapterItems.
+Checks and assertions for AdapterView entries including ChildViews and AdapterItems. Recommend is to use more specific elements like [EspListViewItem](Element EspListViewItem)
 
 **This element inherited all actions and checks from [EspView](Element EspView).**
 
