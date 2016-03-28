@@ -42,7 +42,7 @@ This may be a single matcher or any collections like [Hamcrest allOf(Matcher)](h
 
 > Since Espresso Macchiato **0.1**
 
-Check that the Button has the expected text.
+Check that the element has the expected text.
 
 See also
 * [Espresso Matcher withText(String)](http://developer.android.com/reference/android/support/test/espresso/matcher/ViewMatchers.html#withText(java.lang.String))
