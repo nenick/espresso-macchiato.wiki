@@ -35,6 +35,8 @@ This may be a single matcher or any collections like [Hamcrest allOf(Matcher)](h
 
 ### action xxx
 
+For more actions see also [EspView](Element EspView#element-actions).
+
 > Since Espresso Macchiato **X.X**
 
 Perform ... description
@@ -45,6 +47,8 @@ See also
 
 <a name="element-assertions" />
 # Element Assertions
+
+For more assertions see also [EspView](Element EspView#element-assertions).
 
 ### assert xxx
 
