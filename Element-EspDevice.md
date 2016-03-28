@@ -2,9 +2,9 @@
 
 Provide some common actions and checks which you can do with a device.
 
-* [Match View](#match-view)
-* [Element Actions](#element-actions)
-* [Element Assertions](#element-assertions)
+* [Match view](#match-view)
+* [Element actions](#element-actions)
+* [Element assertions](#element-assertions)
 
 <a name="match-view" />
 # Match view
@@ -61,7 +61,7 @@ See also
 * [Espresso closeSoftKeyboard()](http://developer.android.com/reference/android/support/test/espresso/Espresso.html#closeSoftKeyboard())
 
 <a name="element-assertions" />
-# Element Assertions
+# Element assertions
 
 ### assertOrientationIsPortrait
 
