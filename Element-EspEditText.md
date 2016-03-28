@@ -39,7 +39,7 @@ This may be a single matcher or any collections like [Hamcrest allOf(Matcher)](h
 <a name="element-actions" />
 # Element actions
 
-### replaceTex(String newText)
+### replaceText(String newText)
 
 > Since Espresso Macchiato **0.1**
 
