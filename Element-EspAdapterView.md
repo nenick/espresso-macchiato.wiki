@@ -42,4 +42,4 @@ For actions with AdapterView items see [EspAdapterViewItem](Element EspAdapterVi
 
 > Since Espresso Macchiato **0.3**
 
-Check that the adapter has expected item count
+Check that the AdapterViews adapter has expected item count.
