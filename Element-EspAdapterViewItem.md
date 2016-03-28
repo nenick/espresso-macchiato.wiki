@@ -4,8 +4,9 @@ Checks and assertions for AdapterView entries including ChildViews and AdapterIt
 
 **This element inherited all actions and checks from [EspView](Element EspView).**
 
-* [Match View](#match-view)
-* [Element Actions](#element-actions)
+* [Match view](#match-view)
+* [Element assertions](#element-assertions)
+* [Element actions](#element-actions)
 
 <a name="match-view" />
 # Match view
@@ -31,8 +32,15 @@ Find adapter item with expected value at target adapter item property.
 <a name="element-actions" />
 # Element actions
 
+For more actions see also [EspView](Element EspView#element-actions).
+
 ### scrollTo()
 
 > Since Espresso Macchiato **0.3**
 
 Perform scroll action to specified item.
+
+<a name="element-assertions" />
+# Element assertions
+
+For more assertions see also [EspView](Element EspView#element-assertions).
