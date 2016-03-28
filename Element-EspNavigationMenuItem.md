@@ -42,7 +42,7 @@ For more assertions see also [EspView](Element EspView#element-assertions).
 
 ### assertIsSelected
 
-> Since Espresso Macchiato **X.X**
+> Since Espresso Macchiato **0.1**
 
 Check that the menu item is in state selected.
 
@@ -51,7 +51,7 @@ See also
 
 ### assertIsNotSelected
 
-> Since Espresso Macchiato **X.X**
+> Since Espresso Macchiato **0.1**
 
 Check that the menu item is not in state selected.
 
