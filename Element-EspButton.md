@@ -5,6 +5,7 @@ Checks and assertions for a Button.
 **This element inherited all actions and checks from [EspView](Element EspView).**
 
 * [Match View](#match-view)
+* [Element Actions](#element-actions)
 * [Element Assertions](#element-assertions)
 
 <a name="match-view" />
@@ -35,8 +36,15 @@ Create element with base matcher for given id.
 Create element with custom base matcher. 
 This may be a single matcher or any collections like [Hamcrest allOf(Matcher)](http://hamcrest.org/JavaHamcrest/javadoc/1.3/org/hamcrest/Matchers.html#allOf(java.lang.Iterable))
 
+<a name="element-actions" />
+# Element actions
+
+For more actions see also [EspView](Element EspView#element-actions).
+
 <a name="element-assertions" />
 # Element Assertions
+
+For more assertions see also [EspView](Element EspView#element-assertions).
 
 ### assertTextIs(String expected)
 
