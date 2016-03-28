@@ -4,9 +4,9 @@ Checks and assertions for a EditText.
 
 **This element inherited all actions and checks from [EspView](Element EspView).**
 
-* [Match View](#match-view)
-* [Element Actions](#element-actions)
-* [Element Assertions](#element-assertions)
+* [Match view](#match-view)
+* [Element actions](#element-actions)
+* [Element assertions](#element-assertions)
 
 <a name="match-view" />
 # Match view
