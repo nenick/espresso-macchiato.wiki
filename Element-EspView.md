@@ -3,9 +3,9 @@
 Basic view actions and assertions for a common view. Used as base class for mostly all view elements.
 Extending this element is a good starting point if you need to create a new view element.
 
-* [Match View](#match-view)
-* [Element Actions](#element-actions)
-* [Element Assertions](#element-assertions)
+* [Match view](#match-view)
+* [Element actions](#element-actions)
+* [Element assertions](#element-assertions)
 
 <a name="match-view" />
 # Match view
@@ -50,7 +50,7 @@ See also
 * [Espresso Action click()](http://developer.android.com/reference/android/support/test/espresso/action/ViewActions.html#click())
 
 <a name="element-assertions" />
-# Element Assertions
+# Element assertions
 
 <a name="assertIsDisplayedOnScreen"></a>
 ### assertIsDisplayedOnScreen
