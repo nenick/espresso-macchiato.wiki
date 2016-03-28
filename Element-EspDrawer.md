@@ -4,9 +4,9 @@ Checks and assertions for a Drawer. For assertions and actions with NavigationVi
 
 **This element inherited all actions and checks from [EspView](Element EspView).**
 
-* [Match View](#match-view)
-* [Element Actions](#element-actions)
-* [Element Assertions](#element-assertions)
+* [Match view](#match-view)
+* [Element actions](#element-actions)
+* [Element assertions](#element-assertions)
 
 <a name="match-view" />
 # Match view
@@ -51,8 +51,10 @@ See also
 * [Espresso DrawerAction close()](http://developer.android.com/reference/android/support/test/espresso/contrib/DrawerActions.html#close())
 
 <a name="element-assertions" />
-# Element Assertions
+# Element assertions
 
 For assertions with NavigationView items see [EspNavigationMenuItem](Element EspNavigationMenuItem).
+
+For more assertions see also [EspView](Element EspView#element-assertions).
 
 For more assertions see also [EspView](Element EspView#element-assertions).
