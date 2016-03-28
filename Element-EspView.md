@@ -3,6 +3,11 @@
 Basic view actions and assertions for a common view. Used as base class for mostly all view elements.
 Extending this element is a good starting point if you need to create a new view element.
 
+* [Match View](#match-view)
+* [Element Actions](#element-actions)
+* [Element Assertions](#element-assertions)
+
+<a name="match-view" />
 # Match view
 
 ### EspView.byId(int resourceId)
@@ -22,7 +27,7 @@ Create element with base matcher for given id.
 > Since Espresso Macchiato **0.2**
 
 Create element with custom base matcher. 
-This may be a single matcher or collection like [Hamcrest allOf(Matcher)](http://hamcrest.org/JavaHamcrest/javadoc/1.3/org/hamcrest/Matchers.html#allOf(java.lang.Iterable))
+This may be a single matcher or any collections like [Hamcrest allOf(Matcher)](http://hamcrest.org/JavaHamcrest/javadoc/1.3/org/hamcrest/Matchers.html#allOf(java.lang.Iterable))
 
 ### findView(Matcher<View>... additional)
 
@@ -30,6 +35,7 @@ This may be a single matcher or collection like [Hamcrest allOf(Matcher)](http:/
 
 Access the specified view by his initial base matcher. You can add additional matcher to specify the view by providing them as parameter.
 
+<a name="element-actions" />
 # Element actions
 
 ### click
@@ -43,6 +49,7 @@ See also
 * [assertIsDisplayedOnScreen()](#assertIsDisplayedOnScreen)
 * [Espresso Action click()](http://developer.android.com/reference/android/support/test/espresso/action/ViewActions.html#click())
 
+<a name="element-assertions" />
 # Element Assertions
 
 <a name="assertIsDisplayedOnScreen"></a>
