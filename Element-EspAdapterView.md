@@ -1,0 +1,45 @@
+> Since Espresso Macchiato **0.3**
+
+Base for checks and assertions for a AdapterView.
+
+**This element inherited all actions and checks from [EspView](Element EspView).**
+
+* [Match View](#match-view)
+* [Element Actions](#element-actions)
+* [Element Assertions](#element-assertions)
+
+<a name="match-view" />
+# Match view
+
+### EspAdapterView.dyId(int)
+
+> Since Espresso Macchiato **0.3**
+
+Create element with base matcher for given id.
+
+### EspAdapterView(int resourceId)
+
+> Since Espresso Macchiato **0.3**
+
+Create element with base matcher for given id.
+
+### EspAdapterView(Matcher<View> base)
+
+> Since Espresso Macchiato **0.3**
+
+Create element with custom base matcher. 
+This may be a single matcher or any collections like [Hamcrest allOf(Matcher)](http://hamcrest.org/JavaHamcrest/javadoc/1.3/org/hamcrest/Matchers.html#allOf(java.lang.Iterable))
+
+<a name="element-actions" />
+# Element actions
+
+For actions with adapter view items see [EspAdapterViewItem](Element EspAdapterViewItem)
+
+<a name="element-assertions" />
+# Element Assertions
+
+### assertItemCountIs(int expected)
+
+> Since Espresso Macchiato **0.3**
+
+Check that the adapter has expected item count
