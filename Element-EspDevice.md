@@ -29,7 +29,7 @@ Perform back button click so that the onBackPressed() method is called for the c
 See also
 
 * [Recipe Dummy Launcher](Recipe Dummy Launcher)
-* [Espresso.pressBack()](http://developer.android.com/reference/android/support/test/espresso/Espresso.html#pressBack())
+* [Espresso pressBack()](http://developer.android.com/reference/android/support/test/espresso/Espresso.html#pressBack())
 
 ### rotateToPortrait
 
@@ -58,7 +58,7 @@ Opened keyboards are sometimes not closed between tests and may result in flaky 
 
 See also
 
-* [Espresso.closeSoftKeyboard()](http://developer.android.com/reference/android/support/test/espresso/Espresso.html#closeSoftKeyboard())
+* [Espresso closeSoftKeyboard()](http://developer.android.com/reference/android/support/test/espresso/Espresso.html#closeSoftKeyboard())
 
 <a name="element-assertions" />
 # Element Assertions
