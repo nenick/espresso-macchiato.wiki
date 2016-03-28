@@ -52,7 +52,7 @@ See also
 * [Espresso Action replaceText(String)](http://developer.android.com/reference/android/support/test/espresso/action/ViewActions.html#replaceText(java.lang.String))
 
 <a name="element-assertions" />
-# Element Assertions
+# Element assertions
 
 For more assertions see also [EspView](Element EspView#element-assertions).
 
