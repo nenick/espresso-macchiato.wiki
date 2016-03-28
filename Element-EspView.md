@@ -17,7 +17,7 @@ Create element with base matcher for given id.
 
 Create element with base matcher for given id.
 
-### EspView(Matcher<View> baseMatcher)
+### EspView(Matcher<View> base)
 
 > Since Espresso Macchiato **0.2**
 
