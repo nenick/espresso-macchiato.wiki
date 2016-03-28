@@ -46,7 +46,7 @@ See also
 * [Espresso Action click()](http://developer.android.com/reference/android/support/test/espresso/action/ViewActions.html#click())
 
 <a name="element-assertions" />
-# Element Assertions
+# Element assertions
 
 For more assertions see also [EspView](Element EspView#element-assertions).
 
