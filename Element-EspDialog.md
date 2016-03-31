@@ -23,6 +23,23 @@ Dialog self has not many actions or checks.
 
 Fluent element builder to specify his resources.
 
+* **withRoot(int resource)** *optional* view id to assert a dialog is displayed.
+* **withTitle(int resource)** *optional* title view id.
+* **withMessage(int resource)** *optional* message view id.
+* **withConfirmButton(int resource)** *optional* positive button id.
+* **withDenyButton(int resource)** *optional* negative button id.
+* **withCancelButton(int resource)** *optional* neutral button id.
+
+Example
+
+    new EspDialog(EspDialog.spec()
+            .withRoot(android.support.design.R.id.parentPanel)
+            .withTitle(android.support.design.R.id.alertTitle)
+            .withMessage(R.id.message)
+            .withConfirmButton(R.id.positive)
+            .withDenyButton(R.id.negative)
+            .withCancelButton(R.id.neutral));
+
 ### EspDialog(Spec spec)
 
 > Since Espresso Macchiato **0.2**
