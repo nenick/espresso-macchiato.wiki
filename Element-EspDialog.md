@@ -1,4 +1,4 @@
-> Since Espresso Macchiato **X.X**
+> Since Espresso Macchiato **0.2**
 
 Basic checks and assertions for a Dialog.
 For most actions and checks use the corresponding elements like title, message or buttons. 
