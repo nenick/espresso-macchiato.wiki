@@ -13,6 +13,7 @@ Dialog self has not many actions or checks.
 * [Match view](#match-view)
 * [Element actions](#element-actions)
 * [Element assertions](#element-assertions)
+* [Corresponding elements](#corresponding-elements)
 
 <a name="match-view" />
 # Match view
@@ -65,3 +66,56 @@ Perform dismiss action on Dialog. This is like clicking outside of the dialog in
 For more assertions use the corresponding elements like title, message or buttons.
 
 For more assertions see also [EspView](Element EspView#element-assertions).
+
+<a name="corresponding-elements" />
+# Corresponding elements
+
+### title()
+
+> Since Espresso Macchiato **0.2**
+
+Perform action or assertions for dialog title. 
+
+See also
+
+* [EspTextView](Element EspTextView)
+
+### message()
+
+> Since Espresso Macchiato **0.2**
+
+Perform action or assertions for dialog message.
+
+See also
+
+* [EspTextView](Element EspTextView)
+
+### confirmButton()
+
+> Since Espresso Macchiato **0.2**
+
+Perform action or assertions for dialog positive button.
+
+See also
+
+* [EspButton](Element EspButton)
+
+### denyButton()
+
+> Since Espresso Macchiato **0.2**
+
+Perform action or assertions for dialog negative button.
+
+See also
+
+* [EspButton](Element EspButton)
+
+### cancelButton()
+
+> Since Espresso Macchiato **0.2**
+
+Perform action or assertions for dialog neutral button.
+
+See also
+
+* [EspButton](Element EspButton)
