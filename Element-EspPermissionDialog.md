@@ -38,7 +38,7 @@ See also
 
 Perform click on deny permission button. This will fail if no permission dialog is shown.
 
-> Throws IllegalStateException if you have this permission already granted. Otherwise app would be restarted and let current and all following tests fail. You can safely remove current permissions with [Tool EspPermissionsTool](Tool EspPermissionsTool) and then test deny permission situation.
+> Throws IllegalStateException if you have this permission already granted. Otherwise app would be restarted and let current and all following tests fail. You can safely remove current permissions with [EspPermissionsTool](Tool EspPermissionsTool) and then test deny permission situation.
 
 See also
 
