@@ -57,7 +57,7 @@ For more actions see also [EspView](Element EspView#element-actions).
 
 > Since Espresso Macchiato **0.4**
 
-Perform dismiss action on Dialog. This is like clicking outside of the Dialog Content instead any Dialog button.
+Perform dismiss action on Dialog. This is like clicking outside of the dialog instead any dialog button.
 
 <a name="element-assertions" />
 # Element assertions
