@@ -17,7 +17,7 @@ Dialog self has not many actions or checks.
 <a name="match-view" />
 # Match view
 
-### spec()
+### EspDialog.spec()
 
 > Since Espresso Macchiato **0.2**
 
