@@ -4,6 +4,10 @@ Basic checks and assertions for a Dialog.
 For most actions and checks use the corresponding elements like title, message or buttons. 
 Dialog self has not many actions or checks.
 
+Try first prepared dialogs for common Setups.
+
+* [EspAlertDialog](Element EspAlertDialog)
+* [EspPermissionDialog](Element EspPermissionDialog)
 
 **This element inherited all actions and checks from [EspView](Element EspView).**
 
@@ -14,7 +18,17 @@ Dialog self has not many actions or checks.
 <a name="match-view" />
 # Match view
 
-### spec
+### spec()
+
+> Since Espresso Macchiato **0.2**
+
+Fluent element builder to specify his resources.
+
+### EspDialog(Spec spec)
+
+> Since Espresso Macchiato **0.2**
+
+Create element with given resources.
 
 <a name="element-actions" />
 # Element actions
