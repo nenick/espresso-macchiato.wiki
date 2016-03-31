@@ -9,7 +9,7 @@ Specially when you miss some experience with hamcrest, espresso and common andro
 
 **Support Page Object Pattern:** The current visible screen is called a page.
 Each page has specific elements (Drawer, Button, List, etc).
-And each element has different actions (click, check, scroll, etc). 
+And each element has different actions (click, assert, scroll, etc). 
 For more explanation see http://martinfowler.com/bliki/PageObject.html
 
 **Second goal is to provide some useful tools for testing.**
