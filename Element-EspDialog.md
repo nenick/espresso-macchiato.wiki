@@ -1,13 +1,12 @@
 > Since Espresso Macchiato **0.2**
 
-Basic checks and assertions for a Dialog.
-For most actions and checks use the corresponding elements like title, message or buttons. 
-Dialog self has not many actions or checks.
-
-Try first prepared dialogs for common Setups.
+Basic checks and assertions for a Dialog. Try first if one of the prepared dialogs fit your needs.
 
 * [EspAlertDialog](Element EspAlertDialog)
 * [EspPermissionDialog](Element EspPermissionDialog)
+
+For most actions and checks use the corresponding elements like title, message or buttons. 
+Dialog self has not many actions or checks.
 
 **This element inherited all actions and checks from [EspView](Element EspView).**
 
