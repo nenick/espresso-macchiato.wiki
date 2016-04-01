@@ -1,4 +1,4 @@
-# Basic Espresso guides
+# Basic Espresso recipes
 
 ### [Dummy launcher](Recipe Dummy Launcher)
 
@@ -8,4 +8,4 @@ Back press on your start activity would close app and fail test. Avoid that your
 
 Espresso waits until ui operations are ready but not for background operations. Make Espresso wait with Idling Resources. [more ...](Recipe Idling Resources)
 
-# Espresso Macchiato guides
+# Espresso Macchiato recipes
