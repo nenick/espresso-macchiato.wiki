@@ -34,6 +34,10 @@ Basic counting idling resource example
         }
     }
 
+Register
+
+    Espresso.registerIdlingResources(myIdlingResource);
+
 Usage is
 
     public void myAsyncMethod() {
