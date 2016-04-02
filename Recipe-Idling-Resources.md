@@ -1,15 +1,35 @@
 (in progress!)
 
-Must be implemented in your application.
+IdlingResources is the concept from Espresso to sync with executions on non ui threads.
+
+See alos
+
+* [Espresso IdlingResource](http://developer.android.com/reference/android/support/test/espresso/IdlingResource.html)
+* [Espresso Guide](https://google.github.io/android-testing-support-library/docs/espresso/advanced/index.html#using-registeridlingresource-to-synchronize-with-custom-resources)
+
+Add idling resources as compile time dependency
 
     compile 'com.android.support.test.espresso:espresso-idling-resource:2.2.2'
 
-Basic counting idling resource example
+Implement a basic counting idling resource
 
     public class MyIdlingResource implements IdlingResource {
 
+        private static MyIdlingResource instance;
+
         private int count = 0;
         private ResourceCallback callback;
+
+        public static MyIdlingResource instance() {
+            if(instance == null) {
+                instance = new MyIdlingResource();
+            }
+            return instance;
+        }
+
+        private MyIdlingResource() {
+            // just hide constructor
+        }
 
         public void increment() {
             count++;
@@ -34,11 +54,11 @@ Basic counting idling resource example
         }
     }
 
-Register
+In your test register your idling resource
 
-    Espresso.registerIdlingResources(myIdlingResource);
+    Espresso.registerIdlingResources(MyIdlingResource.instance());
 
-Usage is
+Use idling resource for non ui thread tasks
 
     public void myAsyncMethod() {
         myIdlingResource.increment();
@@ -46,7 +66,7 @@ Usage is
         myIdlingResource.decrement();
     }
 
-More stable usage example
+Here a more stable usage example
 
     public void myAsyncMethod() {
         try {
@@ -57,12 +77,10 @@ More stable usage example
         }
     }
 
-### CountingIdlingResource from contrib
+### CountingIdlingResource from espresso-contrib
 
-To much unused dependencies for your application. 
+Espresso self provides an implementation of the IdlingResource but it lead in much unused dependencies for your application.
 
 ### See also
 
-* https://google.github.io/android-testing-support-library/docs/espresso/advanced/index.html#using-registeridlingresource-to-synchronize-with-custom-resources
-* http://developer.android.com/reference/android/support/test/espresso/IdlingResource.html
 * http://developer.android.com/reference/android/support/test/espresso/contrib/CountingIdlingResource.html
