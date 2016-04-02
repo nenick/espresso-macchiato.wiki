@@ -1,9 +1,11 @@
 IdlingResources is the concept from Espresso to sync with executions on non ui threads.
 
-See alos
+See also
 
 * [Espresso IdlingResource](http://developer.android.com/reference/android/support/test/espresso/IdlingResource.html)
 * [Espresso Guide](https://google.github.io/android-testing-support-library/docs/espresso/advanced/index.html#using-registeridlingresource-to-synchronize-with-custom-resources)
+
+# Use IdlingResource concept
 
 Add idling resources as compile time dependency
 
@@ -79,6 +81,6 @@ Here a more stable usage example
 
 Espresso self provides an implementation of the IdlingResource but it lead in much unused dependencies for your application.
 
-### See also
+See also
 
 * http://developer.android.com/reference/android/support/test/espresso/contrib/CountingIdlingResource.html
