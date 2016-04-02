@@ -1,5 +1,3 @@
-(in progress!)
-
 IdlingResources is the concept from Espresso to sync with executions on non ui threads.
 
 See alos
