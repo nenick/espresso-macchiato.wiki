@@ -58,7 +58,9 @@ For more actions see also [EspView](Element EspView#element-actions).
 
 > Since Espresso Macchiato **0.4**
 
-Perform dismiss action on Dialog. This is like clicking outside of the dialog instead any dialog button.
+Perform dismiss action on Dialog. This is like clicking outside of the dialog instead any dialog button. If the dialog is not cancelable this call have no effect.
+
+* [Espresso pressBack()] (http://developer.android.com/reference/android/support/test/espresso/Espresso.html#pressBack())
 
 <a name="element-assertions" />
 # Element assertions
