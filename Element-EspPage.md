@@ -1,6 +1,6 @@
 > Since Espresso Macchiato **0.1**
 
-Take this as base class for new page objects. Recommend is to give your activity/fragement root layout a unique id to safely check that a specific page is currently shown.
+Take this as base class for new page objects. A page could be an activity, fragment or just a partial view. Recommend is to give your root layout a unique id to safely check that a specific page is currently shown.
 
 **This element inherited all actions and checks from [EspView](Element EspView).**
 
