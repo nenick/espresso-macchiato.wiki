@@ -1,0 +1,59 @@
+# Take screenshot
+
+> Since Espresso Macchiato 0.4
+
+You can take a screenshot every time.
+
+    EspScreenshootTool.take("short description");
+
+# Take screenshot when test fails
+
+> Since Espresso Macchiato 0.4
+
+Use a custom failure handler when a test fails and take a screenshot from the current situation.
+
+    public class CustomFailureHandler implements FailureHandler {
+        private final FailureHandler delegate;
+
+        public CustomFailureHandler(Context targetContext) {
+            delegate = new DefaultFailureHandler(targetContext);
+        }
+
+        @Override
+        public void handle(Throwable error, Matcher<View> viewMatcher) {
+            try {
+                StackTraceElement testClass = FindTestClassFunction.apply(Thread.currentThread().getStackTrace());
+                String className = testClass.getClassName().substring(testClass.getClassName().lastIndexOf(".") + 1);
+                String methodName = testClass.getMethodName();
+
+                ScreenShot.takeScreenShot(getCurrentActivity(), "Failed-" + className + "." + methodName);
+            } catch (Exception e) {
+                Log.e("EspressoMacchiato", "Could not create an image of the current screen.", e);
+            }
+
+            delegate.handle(error, viewMatcher);
+        }
+    }
+
+and register your custom error handler
+
+    @Before
+    public void setupEspresso() {
+        Espresso.setFailureHandler(new CustomFailureHandler(getActivity()));
+    }
+
+> Note: Our [EspressoTestBase](Test Base EspressoTestBase) class takes already a screenshot when test failed.
+
+See also
+
+* Espresso FailureHandler
+
+# Screenshots on device
+
+pull screenshots (use your own package id)
+
+    adb pull /storage/emulated/0/Android/data/de.nenick.espressomacchiato.test/cache/test-screenshots .
+
+delete screenshots (use your own package id)
+
+    adb shell rm /storage/emulated/0/Android/data/de.nenick.espressomacchiato.test/cache/test-screenshots/*
