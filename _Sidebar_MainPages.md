@@ -6,5 +6,5 @@
 * [Available Elements](Available Elements)
 * [Available Tools](Available Tools)
 * [Available Mocks](Available Mocks)
-* [Available Test Base Classes](Available Test Base Classes)
+* [Available Test Base](Available Test Base)
 * [Contribute](Contribute)
