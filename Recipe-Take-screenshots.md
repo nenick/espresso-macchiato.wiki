@@ -6,6 +6,10 @@ You can take a screenshot every time.
 
     EspScreenshootTool.take("short description");
 
+See also
+
+* [EspScreenshotTool](Tool EspScreenshotTool)
+
 # Take screenshot when test fails
 
 > Since Espresso Macchiato 0.4
@@ -46,6 +50,7 @@ and register your custom error handler
 
 See also
 
+* [EspScreenshotTool](Tool EspScreenshotTool)
 * [Espresso FailureHandler](http://developer.android.com/reference/android/support/test/espresso/FailureHandler.html)
 * [Espresso setFailureHandler(FailureHandler)](http://developer.android.com/reference/android/support/test/espresso/Espresso.html#setFailureHandler(android.support.test.espresso.FailureHandler))
 
