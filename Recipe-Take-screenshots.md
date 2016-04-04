@@ -6,9 +6,15 @@ You can take a screenshot every time.
 
     EspScreenshootTool.takeWithName("short description");
 
+With [EspFindTestClassFunction](Test Base EspFindTestClassFunction) can you access the current test class and method name.
+
+    StackTraceElement testClass = EspFindTestClassFunction.apply(Thread.currentThread().getStackTrace());
+    String className = testClass.getClassName().substring(testClass.getClassName().lastIndexOf(".") + 1);
+    String methodName = testClass.getMethodName();
 See also
 
 * [EspScreenshotTool](Tool EspScreenshotTool)
+* [EspFindTestClassFunction](Test Base EspFindTestClassFunction)
 
 # Take screenshot when test fails
 
@@ -28,7 +34,7 @@ Use a custom failure handler when a test fails and take a screenshot from the cu
         @Override
         public void handle(Throwable error, Matcher<View> viewMatcher) {
             try {
-                StackTraceElement testClass = FindTestClassFunction.apply(Thread.currentThread().getStackTrace());
+                StackTraceElement testClass = EspFindTestClassFunction.apply(Thread.currentThread().getStackTrace());
                 String className = testClass.getClassName().substring(testClass.getClassName().lastIndexOf(".") + 1);
                 String methodName = testClass.getMethodName();
 
