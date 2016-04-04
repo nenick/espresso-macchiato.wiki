@@ -4,7 +4,7 @@
 
 You can take a screenshot every time.
 
-    EspScreenshootTool.take("short description");
+    EspScreenshootTool.takeWithName("short description");
 
 See also
 
@@ -32,7 +32,7 @@ Use a custom failure handler when a test fails and take a screenshot from the cu
                 String className = testClass.getClassName().substring(testClass.getClassName().lastIndexOf(".") + 1);
                 String methodName = testClass.getMethodName();
 
-                ScreenShot.takeScreenShot(getCurrentActivity(), "Failed-" + className + "." + methodName);
+                ScreenShot.takeWithName("Failed-" + className + "." + methodName);
             } catch (Exception e) {
                 Log.e("EspressoMacchiato", "Could not create an image of the current screen.", e);
             }
@@ -51,6 +51,7 @@ and register your custom error handler
 See also
 
 * [EspScreenshotTool](Tool EspScreenshotTool)
+* [EspScreenshotFailureHandler](Test Base EspScreenshotFailureHandler)
 * [Espresso FailureHandler](http://developer.android.com/reference/android/support/test/espresso/FailureHandler.html)
 * [Espresso setFailureHandler(FailureHandler)](http://developer.android.com/reference/android/support/test/espresso/Espresso.html#setFailureHandler(android.support.test.espresso.FailureHandler))
 
