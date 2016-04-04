@@ -4,6 +4,8 @@ Create a full screen screenshot from your device, this includes your visible act
 
 ### takeWithName(String name)
 
+> Since Espresso Macchiato 0.4
+
 Takes a screenshot with the given name.
 
 See also
