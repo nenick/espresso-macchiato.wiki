@@ -8,6 +8,11 @@ Create an activity with an button to start your start activity. In your Espresso
 
 Instead of creating your own dummy launcher you can use the prepared activity.
 
-    EspDummyLauncherActivity activity = getActivity();
-    activity.setStartIntent(BaseActivity.class);
-    activity.start();
+    public class MyTest extends EspressoTestCase<EspDummyLauncherActivity> {
+        @Befor
+        public void setup() {
+            EspDummyLauncherActivity activity = getActivity();
+            activity.setStartIntent(BaseActivity.class);
+            activity.start();
+        }
+    }
