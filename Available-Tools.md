@@ -11,4 +11,5 @@ This page contains the list of all tools, with links to their documentation.
 
 ## Common
 
+* [EspScreenshotTool](Tool EspScreenshotTool)
 * [EspWait](Tool EspWait)
