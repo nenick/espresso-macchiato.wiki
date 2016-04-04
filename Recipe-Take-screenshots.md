@@ -46,7 +46,8 @@ and register your custom error handler
 
 See also
 
-* Espresso FailureHandler
+* [Espresso FailureHandler](http://developer.android.com/reference/android/support/test/espresso/FailureHandler.html)
+* [Espresso setFailureHandler(FailureHandler)](http://developer.android.com/reference/android/support/test/espresso/Espresso.html#setFailureHandler(android.support.test.espresso.FailureHandler))
 
 # Screenshots on device
 
