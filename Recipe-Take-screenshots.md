@@ -12,6 +12,8 @@ You can take a screenshot every time.
 
 Use a custom failure handler when a test fails and take a screenshot from the current situation.
 
+> Note: Our [EspressoTestBase](Test Base EspressoTestBase) class takes already a screenshot when test failed.
+
     public class CustomFailureHandler implements FailureHandler {
         private final FailureHandler delegate;
 
@@ -41,8 +43,6 @@ and register your custom error handler
     public void setupEspresso() {
         Espresso.setFailureHandler(new CustomFailureHandler(getActivity()));
     }
-
-> Note: Our [EspressoTestBase](Test Base EspressoTestBase) class takes already a screenshot when test failed.
 
 See also
 
