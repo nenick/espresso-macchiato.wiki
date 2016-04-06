@@ -74,6 +74,14 @@ delete screenshots (use your own package id)
 
 Path examples
 
-* **Android Emulator created with AndroidStudio AVD Manager** `/storage/emulated/0/Android/data/de.nenick.espressomacchiato.test/cache/test-screenshots`
-* **Android Emulator created with -c 512M flag** `/mnt/sdcard/Android/data/de.nenick.espressomacchiato.test/cache/test-screenshots`
-* **Android Emulator started with -sdcard flag**  /storage/1AF4-`1505/Android/data/de.nenick.espressomacchiato.test/cache/test-screenshots`
+* **Android Emulator created with AndroidStudio AVD Manager**
+
+   `/storage/emulated/0/Android/data/de.nenick.espressomacchiato.test/cache/test-screenshots`
+
+* **Android Emulator created with -c 512M flag**
+
+   `/mnt/sdcard/Android/data/de.nenick.espressomacchiato.test/cache/test-screenshots`
+
+* **Android Emulator started with -sdcard flag** (folder 1AF4-1505/ does change)
+
+   `/storage/1AF4-1505/Android/data/de.nenick.espressomacchiato.test/cache/test-screenshots`
