@@ -64,15 +64,15 @@ See also
 
 # Screenshots on device
 
-pull screenshots (use your own package id)
+pull screenshots (replace package id with your own)
 
-    adb pull /storage/emulated/0/Android/data/de.nenick.espressomacchiato/cache/test-screenshots .
+    adb pull <PATH> .
 
 delete screenshots (use your own package id)
 
-    adb shell rm /storage/emulated/0/Android/data/de.nenick.espressomacchiato/cache/test-screenshots/*
+    adb shell rm <PATH>/*
 
-Path examples
+Path examples (replace package id with your own)
 
 * **Android 23 Emulator created with AndroidStudio AVD Manager**
 
