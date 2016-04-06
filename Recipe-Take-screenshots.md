@@ -66,22 +66,26 @@ See also
 
 pull screenshots (use your own package id)
 
-    adb pull /storage/emulated/0/Android/data/de.nenick.espressomacchiato.test/cache/test-screenshots .
+    adb pull /storage/emulated/0/Android/data/de.nenick.espressomacchiato/cache/test-screenshots .
 
 delete screenshots (use your own package id)
 
-    adb shell rm /storage/emulated/0/Android/data/de.nenick.espressomacchiato.test/cache/test-screenshots/*
+    adb shell rm /storage/emulated/0/Android/data/de.nenick.espressomacchiato/cache/test-screenshots/*
 
 Path examples
 
-* **Android Emulator created with AndroidStudio AVD Manager**
+* **Android 23 Emulator created with AndroidStudio AVD Manager**
 
-   `/storage/emulated/0/Android/data/de.nenick.espressomacchiato.test/cache/test-screenshots`
+   `/storage/emulated/0/Android/data/de.nenick.espressomacchiato/cache/test-screenshots`
 
-* **Android Emulator created with -c 512M flag**
+* **Android 23 Emulator created with -c 512M flag**
 
-   `/mnt/sdcard/Android/data/de.nenick.espressomacchiato.test/cache/test-screenshots`
+   `/mnt/sdcard/Android/data/de.nenick.espressomacchiato/cache/test-screenshots`
 
-* **Android Emulator started with -sdcard flag** (folder 1AF4-1505/ does change)
+* **Android 23 Emulator started with -sdcard flag** (folder 1AF4-1505/ does change)
 
-   `/storage/1AF4-1505/Android/data/de.nenick.espressomacchiato.test/cache/test-screenshots`
+   `/storage/1AF4-1505/Android/data/de.nenick.espressomacchiato/cache/test-screenshots`
+
+* **Old Android Version Emulator** (e.g. Android 8)
+
+   The package name changes from `de.nenick.espressomacchiato` to `de.nenick.espressomacchiato.test`
