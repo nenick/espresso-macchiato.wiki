@@ -64,11 +64,11 @@ See also
 
 # Screenshots on device
 
-pull screenshots (replace package id with your own)
+pull screenshots
 
     adb pull <PATH> .
 
-delete screenshots (use your own package id)
+delete screenshots
 
     adb shell rm <PATH>/*
 
