@@ -1,0 +1,1 @@
+> Warning: Only ViewMatchers.assertThat will trigger this error handler. Other assertThat implementations don't trigger this.
