@@ -1,1 +1,1 @@
-> Warning: Only ViewMatchers.assertThat will trigger this error handler. Other assertThat implementations don't trigger this.
+> Warning: Failure handler is only be called when using onView/onData but with assertThat and co not. 
