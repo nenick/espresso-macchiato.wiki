@@ -66,26 +66,8 @@ See also
 
 pull screenshots
 
-    adb pull <PATH> .
+    adb pull /data/data/${applicationId}/files/test-screenshots .
 
 delete screenshots
 
-    adb shell rm <PATH>/*
-
-Path examples (replace package id with your own)
-
-* **Android 23 Emulator created with AndroidStudio AVD Manager**
-
-   `/storage/emulated/0/Android/data/de.nenick.espressomacchiato/cache/test-screenshots`
-
-* **Android 23 Emulator created with -c 512M flag**
-
-   `/mnt/sdcard/Android/data/de.nenick.espressomacchiato/cache/test-screenshots`
-
-* **Android 23 Emulator started with -sdcard flag** (folder 1AF4-1505/ does change)
-
-   `/storage/1AF4-1505/Android/data/de.nenick.espressomacchiato/cache/test-screenshots`
-
-* **Old Android Version Emulator** (e.g. Android 8)
-
-   The package name changes from `de.nenick.espressomacchiato` to `de.nenick.espressomacchiato.test`
+    adb shell rm /data/data/${applicationId}/files/test-screenshots/*
