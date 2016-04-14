@@ -12,4 +12,8 @@ Espresso waits until ui operations are ready but not for background operations. 
 
 Take screenshots for documentation or capture the current state when a test is failing. [more ...](Recipe Take screenshots)
 
+### [Test Module](Recipe Test Module) 
+
+Instrumentation tests can be divided in separate modules. So you can have different tests for different flavours and build types. [more ...](Recipe Test Module)
+
 # Espresso Macchiato recipes
