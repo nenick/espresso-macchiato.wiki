@@ -72,11 +72,11 @@ To see changes for espresso-macchiato and committing them its necessary go to `S
 
 ### Push your changes to github
 
-One drawback of submodules is you must push espresso-macchiato changes separately to your project. Select espresso-macchiato folder or change on command line to it and then commit/push your changes. 
+One drawback of submodules is you must push espresso-macchiato changes separately within your project. Select espresso-macchiato folder or change on command line into it and then commit/push your changes.
 
 ### Sync with master branch
 
-To take changes from master be sure you are on your collaborator branch.
+To take changes from master be sure you are on your collaborator branch and inside espresso-macchiato project root folder.
 
     git merge master
 
