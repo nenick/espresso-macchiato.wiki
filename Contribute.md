@@ -78,6 +78,8 @@ One drawback of submodules is you must push espresso-macchiato changes separatel
 
 To take changes from master be sure you are on your collaborator branch and inside espresso-macchiato project root folder.
 
+> (TODO) try alternative where we can see when which content was merged
+
     git merge master
 
 # Create release
