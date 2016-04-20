@@ -21,22 +21,22 @@ Submodule gives the possibility to always change/extend this library without wai
 
 ### Setup
 
-Add your specific espresso-macchiato team branch as submodule 
+On command line switch into your project folder and add your specific espresso-macchiato team branch as submodule 
 
     git submodule add -b collaborator/my-team git://github.com/nenick/espresso-macchiato.git
 
-Include espresso-macchiato modules in your settings.xml
+Include espresso-macchiato modules in your settings.gradle
 
     include ':espresso-macchiato'
     project(':espresso-macchiato').projectDir = new File(rootDir, "espresso-macchiato/espresso-macchiato")
     include ':uiautomator-noop'
     project(':uiautomator-noop').projectDir = new File(rootDir, "espresso-macchiato/uiautomator-noop")
 
-In your project change espresso-macchiato dependency to new submodule
+In your modules change espresso-macchiato dependency to new submodule
 
     androidTestCompile project(':espresso-macchiato')
 
-Now the espresso-machiato is ready to drink.
+Now the espresso-machiato is ready to enjoy.
 
 ### Push back changes
 
