@@ -38,6 +38,10 @@ In your modules change espresso-macchiato dependency to new submodule
 
 Now the espresso-machiato is ready to enjoy.
 
+### Register VCS root
+
+In Settings > Version Control add the espresso-macchiato root.
+
 ### Init/Update submodule
 
     git submodule update --init --recursive
