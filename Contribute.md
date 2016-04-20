@@ -6,18 +6,20 @@ Contribution is always welcome!
 
 # Code contribution
 
-### Test before you push
+## Test before you push
 
 Always write some tests to prove the functionality and stability for new elements and tools.
 Run basic tests to have a high chance that automatic build and test will not fail.
 
     ./test-roject.sh
 
-### Workflow with submodule
+## Workflow with submodule
 
 > Intended for collaborators which has write permission but does also work if you use a fork.
 
 Submodule gives the possibility to always change/extend this library without waiting for new releases. Alternative you can create snapshots for your own, but this would mean always to change and build your snapshot before you can use the changes in your current project.
+
+### Setup
 
 Add your specific espresso-macchiato team branch as submodule 
 
@@ -33,6 +35,12 @@ Include espresso-macchiato modules in your settings.xml
 In your project change espresso-macchiato dependency to new submodule
 
     androidTestCompile project(':espresso-macchiato')
+
+Now the espresso-machiato is ready to drink.
+
+### Sync with master branch
+
+(todo)
 
 # Create release
 
