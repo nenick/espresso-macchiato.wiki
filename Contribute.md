@@ -15,7 +15,7 @@ Run basic tests to have a high chance that automatic build and test will not fai
 
 ### Workflow with submodule
 
-> Description for collaborator which has write permission but does also work if you use a fork.
+> Intended for collaborators which has write permission but does also work if you use a fork.
 
 Submodule gives the possibility to always change/extend this library without waiting for new releases. Alternative you can create snapshots for your own, but this would mean always to change and build your snapshot before you can use the changes in your current project.
 
@@ -30,27 +30,4 @@ Change espresso-macchiato dependency to new submodule
 Add espresso-macchiato modules in your settings.xml
 
     include ':espresso-macchiato'
-    project(":espresso-macchiato").projectDir = new File(rootDir, "espresso-macchiato/espresso-macchiato")
-    include ':uiautomator-noop'
-    project(":uiautomator-noop").projectDir = new File(rootDir, "espresso-macchiato/uiautomator-noop")
-
-# Create release
-
-Finish RELEASE_NOTES.md and run following command from your PC (change version!):
-
-    ./gradlew :library:release -Prelease.version=1.2.0
-
-This command will do and trigger:
-
-1. do: check current git status for not synchronized changes
-2. do: create new release tag with given release.version
-3. do: push release tag to github
-4. trigger: circle ci to build and test the release tag
-5. trigger: circle ci to push the release artifacts to github
-6. trigger: circle ci to push the release artifacts to bintray
-
-When last trigger was successful the release is ready to use. 
-As last step update the version at:
-
-* [Wiki Sidebar](https://github.com/nenick/espresso-macchiato/wiki/_Sidebar_MainPages/_edit)
-* [Get Started](https://github.com/nenick/espresso-macchiato/wiki/Get-Started/_edit)
+    project(":espresso-macchiato").projectDir =
