@@ -38,6 +38,10 @@ In your modules change espresso-macchiato dependency to new submodule
 
 Now the espresso-machiato is ready to enjoy.
 
+### Init/Update submodule
+
+    git submodule update --init --recursive
+
 ### Push back changes
 
 (todo)
