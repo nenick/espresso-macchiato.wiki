@@ -38,6 +38,10 @@ In your project change espresso-macchiato dependency to new submodule
 
 Now the espresso-machiato is ready to drink.
 
+### Push back changes
+
+(todo)
+
 ### Sync with master branch
 
 (todo)
