@@ -38,9 +38,33 @@ In your modules change espresso-macchiato dependency to new submodule
 
 Now the espresso-machiato is ready to enjoy.
 
-### Register VCS root
+### Known setup issues
 
-In Settings > Version Control add the espresso-macchiato root.
+#### Dependency issues with com.android.test modules
+
+For test module the dependency resolution is different than for application and library modules and a confusing error may popup. The solution is to exclude conflicting dependencies.
+
+    compile(project(':espresso-macchiato')) { exclude module: 'design' }
+
+Error message
+
+    Error:(73) Error retrieving parent for item: No resource found that matches the given name 'TextAppearance.AppCompat.Display1'.
+    Error:(76) Error retrieving parent for item: No resource found that matches the given name 'TextAppearance.AppCompat.Caption'.
+    Error:(77) Error retrieving parent for item: No resource found that matches the given name 'TextAppearance.AppCompat.Caption'.
+    Error:(80) Error retrieving parent for item: No resource found that matches the given name 'TextAppearance.AppCompat.Caption'.
+    Error:(83) Error retrieving parent for item: No resource found that matches the given name 'TextAppearance.AppCompat.Caption'.
+    Error:(90) Error retrieving parent for item: No resource found that matches the given name 'TextAppearance.AppCompat.Button'.
+
+    Error:(97, 5) No resource found that matches the given name: attr 'textAllCaps'.
+    Error:(102, 5) No resource found that matches the given name: attr 'elevation'.
+    Error:(113, 5) No resource found that matches the given name: attr 'backgroundTint'.
+    Error:(113, 5) No resource found that matches the given name: attr 'elevation'.
+    Error:(122, 5) No resource found that matches the given name: attr 'elevation'.
+    Error:(131, 5) No resource found that matches the given name: attr 'elevation'.
+
+### Register VCS root in Android Studio
+
+To see changes for espresso-macchiato and committing them its necessary go to `Settings > Version Control` and add the espresso-macchiato VCS root. The espresso-macchiato VCS root should already be listed but must be selected and then press `+`.
 
 ### Init/Update submodule
 
