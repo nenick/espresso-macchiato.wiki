@@ -30,4 +30,6 @@ Change espresso-macchiato dependency to new submodule
 Add espresso-macchiato modules in your settings.xml
 
     include ':espresso-macchiato'
-    project(":espresso-macchiato").projectDir =
+    project(':espresso-macchiato').projectDir = new File(rootDir, "espresso-macchiato/espresso-macchiato")
+    include ':uiautomator-noop'
+    project(':uiautomator-noop').projectDir = new File(rootDir, "espresso-macchiato/uiautomator-noop")
