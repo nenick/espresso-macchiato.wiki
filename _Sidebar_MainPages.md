@@ -1,4 +1,4 @@
-**[Release 0.3.0](https://github.com/nenick/espresso-macchiato/releases) is out!**
+**[Release 0.4.0](https://github.com/nenick/espresso-macchiato/releases) is out!**
 
 * [Home](Home)
 * [Get Started](Get Started)
