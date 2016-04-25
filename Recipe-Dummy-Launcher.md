@@ -8,6 +8,8 @@ Create an activity with an button to start your start activity. In your Espresso
 
 Instead of creating your own dummy launcher you can use the prepared activity.
 
+> Warning: Work only for library modules. For application modules the activities manifest entry can not be done in androidTest scope. Instead use the debug or some testing type scope.
+
     public class MyTest extends EspressoTestCase<EspDummyLauncherActivity> {
         @Befor
         public void setup() {
