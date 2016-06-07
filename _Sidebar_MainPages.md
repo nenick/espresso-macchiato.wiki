@@ -3,8 +3,14 @@
 * [Home](Home)
 * [Get Started](Get Started)
 * [Cookbook](Cookbook)
-* [Available Elements](Available Elements)
-* [Available Tools](Available Tools)
+
+**Available Stuff**
+
+* [Elements](Available Elements)
+* [Tools](Available Tools)
 * [Intent Stubbing](http://nenick.github.io/espresso-macchiato/javadoc/de/nenick/espressomacchiato/intents/package-summary.html)
-* [Available Test Base](Available Test Base)
+* [Test Base](Available Test Base)
+
+**Support**
+
 * [Contribute](Contribute)
