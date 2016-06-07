@@ -7,9 +7,9 @@
 **Available Stuff**
 
 * [View Elements](Available Elements)
-* [Tools](Available Tools)
+* [Common Tools](Available Tools)
 * [Intent Stubbing](http://nenick.github.io/espresso-macchiato/javadoc/de/nenick/espressomacchiato/intents/package-summary.html)
-* [Test Base](Available Test Base)
+* [Testing Base](Available Test Base)
 
 **Support**
 
