@@ -2,10 +2,6 @@ To get started you can also look at this [example project](https://github.com/ne
 
 ## Add Espresso Macchiato to your project
 
-Add custom repository
-
-    maven { url = "https://dl.bintray.com/nenick/maven/" }
-
 Add test dependency
 
     androidTestCompile ('de.nenick:espresso-macchiato:0.5.0')
