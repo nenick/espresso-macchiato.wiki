@@ -82,6 +82,22 @@ To take changes from master be sure you are on your collaborator branch and insi
 
     git merge master
 
+# Merge collaborator branches
+
+New clone from espresso-macchiato repository.
+
+     git clone https://github.com/nenick/espresso-macchiato.git
+
+Checkout collaborator branch
+    
+    cd espresso-macchiato
+    git checkout collaborator/..
+
+Back to master and merge branch (--no-ff keeps history from where and when it was merged)
+
+    git checkout master
+    git merge --no-ff collaborator/ateam
+
 # Create release
 
 Finish RELEASE_NOTES.md and run following command from your PC (change version!):
