@@ -98,6 +98,9 @@ Back to master and merge branch (--no-ff keeps history from where and when it wa
     git checkout master
     git merge --no-ff collaborator/ateam
 
+At least check commits what have changed and is it tested. 
+If code must be changed always call the collaborator teams first.
+
 # Create release
 
 Finish RELEASE_NOTES.md and run following command from your PC (change version!):
