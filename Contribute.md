@@ -82,24 +82,30 @@ To take changes from master be sure you are on your collaborator branch and insi
 
     git merge master
 
-# Merge collaborator branches
+# Merge master and collaborator branches
 
 New clone from espresso-macchiato repository.
 
      git clone https://github.com/nenick/espresso-macchiato.git
 
-Checkout collaborator branch
+Checkout collaborator branch so it can be merged.
     
     cd espresso-macchiato
     git checkout collaborator/..
 
-Back to master and merge branch (--no-ff keeps history from where and when it was merged)
+Merge master into collaborator branch. (--no-ff keeps history for commits from where and when it was merged)
+
+    git merge --no-ff master
+
+Merge collaborator into master branch. 
 
     git checkout master
     git merge --no-ff collaborator/ateam
 
-At least check commits what have changed and is it tested. 
-If code must be changed always call the collaborator teams first.
+> The --no-ff option keeps the history for commits from where and when they was merged.
+
+At least check all commits for what have changed and is it tested. 
+If code must be changed always call the branch owner first I he can do it in his branch.
 
 # Create release
 
