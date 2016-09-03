@@ -93,7 +93,7 @@ Checkout collaborator branch so it can be merged.
     cd espresso-macchiato
     git checkout collaborator/..
 
-Merge master into collaborator branch. (--no-ff keeps history for commits from where and when it was merged)
+Merge master into collaborator branch.
 
     git merge --no-ff master
 
