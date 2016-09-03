@@ -85,6 +85,8 @@ Checkout collaborator branch so it can be merged.
     cd espresso-macchiato
     git checkout collaborator/..
 
+> You can first try out and inspect all changes with ```git merge --squash branchName```
+
 Merge master into collaborator branch.
 
     git merge --no-ff master
@@ -95,9 +97,6 @@ Merge collaborator into master branch.
     git merge --no-ff collaborator/ateam
 
 > The --no-ff option keeps the history for commits from where and when they was merged. So they can easly be analyzed and reverted if necessary.
-
-At least check all commits for what have changed and is it tested. 
-If code must be changed always call the branch owner first I he can do it in his branch.
 
 # Create release
 
