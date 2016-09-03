@@ -74,15 +74,7 @@ To see changes for espresso-macchiato and committing them its necessary go to `S
 
 One drawback of submodules is you must push espresso-macchiato changes separately within your project. Select espresso-macchiato folder or change on command line into it and then commit/push your changes.
 
-### Sync with master branch
-
-To take changes from master be sure you are on your collaborator branch and inside espresso-macchiato project root folder.
-
-> (TODO) try alternative where we can see when which content was merged
-
-    git merge master
-
-# Merge master and collaborator branches
+# Sync master and collaborator branches
 
 New clone from espresso-macchiato repository.
 
@@ -102,7 +94,7 @@ Merge collaborator into master branch.
     git checkout master
     git merge --no-ff collaborator/ateam
 
-> The --no-ff option keeps the history for commits from where and when they was merged.
+> The --no-ff option keeps the history for commits from where and when they was merged. So they can easly be analyzed and reverted if necessary.
 
 At least check all commits for what have changed and is it tested. 
 If code must be changed always call the branch owner first I he can do it in his branch.
