@@ -6,6 +6,8 @@ Add test dependency
 
     androidTestCompile ('de.nenick:espresso-macchiato:0.5.0')
 
+> Explicit espresso dependency is not necessary.
+
 Add additional test dependency when your need permission handling
 
     androidTestCompile 'com.android.support.test.uiautomator:uiautomator-v18:2.1.2'
